@@ -1,0 +1,13 @@
+name = "ironvault"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+workers_dev = true
+
+[vars]
+BASE_URL = "https://ironvault.nmenterprisessteel.workers.dev"
+ADMIN_EMAIL = "nmenterprisessteel@gmail.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ironvault"
+database_id = "588a986f-253d-4a8a-aa5e-8ce32ee3025e"
