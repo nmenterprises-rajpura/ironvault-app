@@ -6,6 +6,7 @@ workers_dev = true
 [vars]
 BASE_URL = "https://ironvault.nmenterprisessteel.workers.dev"
 ADMIN_EMAIL = "nmenterprisessteel@gmail.com"
+GOOGLE_CLIENT_ID = "626695715934-k8q6ada9gsreas7qkfklqknp2t9tv2k6.apps.googleusercontent.com"
 
 [[d1_databases]]
 binding = "DB"
